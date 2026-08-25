@@ -1,0 +1,153 @@
+response_id,submitted_date,cohort,major_group,grade,python_experience,study_hours_per_week,preferred_topic,learning_style,project_interest,satisfaction_score,team_project_preference,has_laptop
+RES-3001,2026-03-01,8th,Business,1,No Experience,1,Python Basics,Reading,Cafe Sales,2,Solo,No
+RES-3002,2026-03-02,8th,Humanities,2,Basic,3,Visualization,Video,Survey Analysis,5,Pair,Yes
+RES-3003,2026-03-03,8th,Business,3,Project,5,Machine Learning,Practice,Movie Ratings,4,Team,Yes
+RES-3004,2026-03-04,8th,Humanities,4,No Experience,8,Data Analysis,Team Study,Cafe Sales,3,Solo,Yes
+RES-3005,2026-03-05,8th,Business,1,Basic,2,SQL,Reading,Survey Analysis,5,Pair,Yes
+RES-3006,2026-03-06,8th,Humanities,2,Project,4,Data Analysis,Video,Movie Ratings,4,Team,Yes
+RES-3007,2026-03-07,8th,Business,3,No Experience,6,SQL,Practice,Cafe Sales,3,Solo,Yes
+RES-3008,2026-03-08,8th,Social Science,4,Basic,1,Python Basics,Team Study,Survey Analysis,5,Pair,Yes
+RES-3009,2026-03-09,8th,Economics,1,Project,3,Visualization,Reading,Movie Ratings,5,Team,Yes
+RES-3010,2026-03-10,8th,Social Science,2,No Experience,5,Machine Learning,Practice,Cafe Sales,4,Solo,No
+RES-3011,2026-03-11,8th,Economics,3,Basic,1,Visualization,Team Study,Survey Analysis,3,Pair,Yes
+RES-3012,2026-03-12,8th,Social Science,4,Project,3,Machine Learning,Reading,Movie Ratings,5,Team,Yes
+RES-3013,2026-03-13,8th,Economics,2,No Experience,5,Data Analysis,Video,Cafe Sales,3,Solo,Yes
+RES-3014,2026-03-14,8th,Social Science,3,Basic,8,SQL,Practice,Cafe Sales,3,Pair,Yes
+RES-3015,2026-03-15,8th,Engineering,4,Project,2,Python Basics,Team Study,Survey Analysis,5,Solo,Yes
+RES-3016,2026-03-16,8th,Natural Science,1,No Experience,4,SQL,Reading,Movie Ratings,4,Pair,Yes
+RES-3017,2026-03-17,8th,Engineering,2,Basic,6,Python Basics,Video,Cafe Sales,4,Team,Yes
+RES-3018,2026-03-18,8th,Natural Science,3,Project,1,Visualization,Practice,Survey Analysis,3,Solo,Yes
+RES-3019,2026-03-19,8th,Engineering,4,No Experience,3,Machine Learning,Reading,Movie Ratings,5,Pair,No
+RES-3020,2026-03-20,8th,Natural Science,1,Project,5,Data Analysis,Video,Cafe Sales,4,Team,Yes
+RES-3021,2026-03-21,8th,Engineering,2,No Experience,1,Machine Learning,Practice,Survey Analysis,2,Solo,Yes
+RES-3022,2026-03-01,8th,Business,3,Basic,3,,Team Study,Movie Ratings,5,Pair,Yes
+RES-3023,2026-03-02,8th,Humanities,4,Project,5,SQL,Reading,Cafe Sales,4,Team,Yes
+RES-3024,2026-03-03,8th,Business,1,No Experience,8,Python Basics,Video,Survey Analysis,3,Solo,Yes
+RES-3025,2026-03-04,8th,Humanities,3,Basic,2,Visualization,Practice,Movie Ratings,3,Pair,Yes
+RES-3026,2026-03-05,8th,Business,4,Project,4,Python Basics,Team Study,Cafe Sales,5,Team,Yes
+RES-3027,2026-03-06,8th,Humanities,1,No Experience,6,Visualization,Reading,Cafe Sales,4,Solo,Yes
+RES-3028,2026-03-07,8th,Business,2,Basic,1,Machine Learning,Practice,Survey Analysis,3,Pair,No
+RES-3029,2026-03-08,8th,Social Science,3,Project,3,Data Analysis,Team Study,Movie Ratings,5,Solo,Yes
+RES-3030,2026-03-09,8th,Economics,4,No Experience,5,SQL,Reading,Cafe Sales,4,Pair,Yes
+RES-3031,2026-03-10,8th,Social Science,1,Basic,1,Data Analysis,Video,Survey Analysis,3,Team,Yes
+RES-3032,2026-03-11,8th,Economics,2,Project,3,SQL,Practice,Movie Ratings,5,Solo,Yes
+RES-3033,2026-03-12,8th,Social Science,3,No Experience,5,Python Basics,Team Study,Cafe Sales,4,Pair,Yes
+RES-3034,2026-03-13,8th,Economics,4,Basic,8,Visualization,Reading,Survey Analysis,4,Team,Yes
+RES-3035,2026-03-14,8th,Social Science,1,Project,2,Machine Learning,Video,Movie Ratings,3,Solo,Yes
+RES-3036,2026-03-15,8th,Engineering,2,No Experience,,Visualization,Practice,Cafe Sales,5,Pair,Yes
+RES-3037,2026-03-16,8th,Natural Science,4,Basic,6,Machine Learning,Reading,Survey Analysis,4,Team,No
+RES-3038,2026-03-17,8th,Engineering,1,Project,1,Data Analysis,Video,Movie Ratings,3,Solo,Yes
+RES-3039,2026-03-18,8th,Natural Science,2,Basic,3,SQL,Practice,Cafe Sales,5,Pair,Yes
+RES-3040,2026-03-19,8th,Engineering,3,Project,5,Python Basics,Team Study,Cafe Sales,4,Team,Yes
+RES-3041,2026-03-20,8th,Natural Science,4,No Experience,1,SQL,Reading,Survey Analysis,3,Solo,Yes
+RES-3042,2026-03-21,8th,Engineering,1,Basic,3,Python Basics,Video,Movie Ratings,3,Pair,Yes
+RES-3043,2026-03-01,8th,Business,2,Project,5,Visualization,Practice,Cafe Sales,5,Solo,Yes
+RES-3044,2026-03-02,8th,Humanities,3,No Experience,8,Machine Learning,Team Study,Survey Analysis,4,Pair,Yes
+RES-3045,2026-03-03,8th,Business,4,Basic,2,Data Analysis,Reading,Movie Ratings,3,Team,Yes
+RES-3046,2026-03-04,8th,Humanities,1,Project,4,Machine Learning,Practice,Cafe Sales,5,Solo,No
+RES-3047,2026-03-05,8th,Business,2,No Experience,6,Data Analysis,Team Study,Survey Analysis,4,Pair,Yes
+RES-3048,2026-03-06,8th,Humanities,3,Basic,1,SQL,Reading,Movie Ratings,3,Team,Yes
+RES-3049,2026-03-07,8th,Business,1,Project,3,Python Basics,,Cafe Sales,3,Solo,Yes
+RES-3050,2026-03-08,8th,Social Science,2,No Experience,5,Visualization,Practice,Survey Analysis,5,Pair,Yes
+RES-3051,2026-03-09,8th,Economics,3,Basic,1,Python Basics,Team Study,Movie Ratings,4,Team,Yes
+RES-3052,2026-03-10,8th,Social Science,4,Project,3,Visualization,Reading,Cafe Sales,3,Solo,Yes
+RES-3053,2026-03-11,8th,Economics,1,No Experience,5,Machine Learning,Video,Cafe Sales,4,Pair,Yes
+RES-3054,2026-03-12,8th,Social Science,2,Basic,8,Data Analysis,Practice,Survey Analysis,4,Team,Yes
+RES-3055,2026-03-13,8th,Economics,3,Project,2,SQL,Reading,Movie Ratings,3,Solo,No
+RES-3056,2026-03-14,8th,Social Science,4,No Experience,4,Data Analysis,Video,Cafe Sales,5,Pair,Yes
+RES-3057,2026-03-15,8th,Engineering,1,Basic,6,SQL,Practice,Survey Analysis,5,Solo,Yes
+RES-3058,2026-03-16,8th,Natural Science,2,No Experience,1,Python Basics,Team Study,Movie Ratings,4,Pair,Yes
+RES-3059,2026-03-17,8th,Engineering,3,Basic,3,Visualization,Reading,Cafe Sales,3,Team,Yes
+RES-3060,2026-03-18,8th,Natural Science,4,Project,5,Machine Learning,Video,Survey Analysis,5,Solo,Yes
+RES-3061,2026-03-19,8th,Engineering,2,No Experience,1,Visualization,Practice,Movie Ratings,3,Pair,Yes
+RES-3062,2026-03-20,8th,Natural Science,3,Basic,3,Machine Learning,Team Study,Cafe Sales,3,Team,Yes
+RES-3063,2026-03-21,8th,Engineering,4,Project,5,Data Analysis,Reading,Survey Analysis,5,Solo,Yes
+RES-3064,2026-03-01,8th,Business,1,No Experience,8,SQL,Practice,Movie Ratings,4,Pair,No
+RES-3065,2026-03-02,8th,Humanities,2,Basic,2,Python Basics,Team Study,Cafe Sales,4,Team,Yes
+RES-3066,2026-03-03,8th,Business,3,Project,4,SQL,Reading,Cafe Sales,3,Solo,Yes
+RES-3067,2026-03-04,8th,Humanities,4,No Experience,6,Python Basics,Video,Survey Analysis,5,Pair,Yes
+RES-3068,2026-03-05,8th,Business,1,Basic,1,Visualization,Practice,Movie Ratings,4,Team,Yes
+RES-3069,2026-03-06,8th,Humanities,2,Project,3,Machine Learning,Team Study,Cafe Sales,3,Solo,Yes
+RES-3070,2026-03-07,8th,Business,3,No Experience,5,Data Analysis,Reading,Survey Analysis,5,Pair,Yes
+RES-3071,2026-03-08,8th,Social Science,4,Basic,1,Machine Learning,Video,Movie Ratings,4,Solo,Yes
+RES-3072,2026-03-09,8th,Economics,1,Project,3,Data Analysis,Practice,Cafe Sales,3,Pair,Yes
+RES-3073,2026-03-10,8th,Social Science,3,No Experience,5,SQL,Reading,Survey Analysis,2,Team,No
+RES-3074,2026-03-11,8th,Economics,4,Basic,8,Python Basics,Video,Movie Ratings,5,Solo,Yes
+RES-3075,2026-03-12,8th,Social Science,1,Project,2,Visualization,Practice,Cafe Sales,4,Pair,Yes
+RES-3076,2026-03-13,8th,Economics,2,No Experience,4,Python Basics,Team Study,Survey Analysis,3,Team,Yes
+RES-3077,2026-03-14,8th,Social Science,3,Project,6,Visualization,Reading,Movie Ratings,5,Solo,Yes
+RES-3078,2026-03-15,8th,Engineering,4,No Experience,1,Machine Learning,Video,Cafe Sales,4,Pair,Yes
+RES-3079,2026-03-16,8th,Natural Science,1,Basic,3,,Practice,Cafe Sales,3,Team,Yes
+RES-3080,2026-03-17,8th,Engineering,2,Project,5,SQL,Team Study,Survey Analysis,5,Solo,Yes
+RES-3081,2026-03-18,8th,Natural Science,3,No Experience,1,Data Analysis,Reading,Movie Ratings,4,Pair,Yes
+RES-3082,2026-03-19,8th,Engineering,4,Basic,3,SQL,Practice,Cafe Sales,4,Team,No
+RES-3083,2026-03-20,8th,Natural Science,1,Project,5,Python Basics,Team Study,Survey Analysis,3,Solo,Yes
+RES-3084,2026-03-21,8th,Engineering,2,No Experience,8,Visualization,Reading,Movie Ratings,5,Pair,Yes
+RES-3085,2026-03-01,8th,Business,4,Basic,2,Machine Learning,Video,Cafe Sales,4,Solo,Yes
+RES-3086,2026-03-02,8th,Humanities,1,Project,4,Visualization,Practice,Survey Analysis,3,Pair,Yes
+RES-3087,2026-03-03,8th,Business,2,No Experience,6,Machine Learning,Team Study,Movie Ratings,5,Team,Yes
+RES-3088,2026-03-04,8th,Humanities,3,Basic,1,Data Analysis,Reading,Cafe Sales,4,Solo,Yes
+RES-3032,2026-03-11,8th,Economics,2,Project,3,SQL,Practice,Movie Ratings,5,Solo,Yes
+RES-3089,2026-03-05,8th,Business,4,Project,3,SQL,Video,Survey Analysis,4,Pair,Yes
+RES-3090,2026-03-06,8th,Humanities,1,No Experience,5,Python Basics,Practice,Movie Ratings,3,Team,Yes
+RES-3091,2026-03-07,8th,Business,2,Basic,1,SQL,Reading,Cafe Sales,5,Solo,No
+RES-3092,2026-03-08,8th,Social Science,3,Project,3,Python Basics,Video,Cafe Sales,4,Pair,Yes
+RES-3093,2026-03-09,8th,Economics,4,No Experience,5,Visualization,Practice,Survey Analysis,2,Team,Yes
+RES-3094,2026-03-10,8th,Social Science,1,Basic,8,Machine Learning,Team Study,Movie Ratings,5,Solo,Yes
+RES-3095,2026-03-11,8th,Economics,2,Project,2,Data Analysis,Reading,Cafe Sales,4,Pair,Yes
+RES-3096,2026-03-12,8th,Social Science,3,Basic,4,Machine Learning,Video,Survey Analysis,3,Team,Yes
+RES-3097,2026-03-13,8th,Economics,1,Project,,Data Analysis,Practice,Movie Ratings,3,Solo,Yes
+RES-3098,2026-03-14,8th,Social Science,2,No Experience,1,SQL,Team Study,Cafe Sales,5,Pair,Yes
+RES-3099,2026-03-15,8th,Engineering,3,Basic,3,Python Basics,Reading,Survey Analysis,4,Solo,Yes
+RES-3100,2026-03-16,8th,Natural Science,4,Project,5,Visualization,Practice,Movie Ratings,3,Pair,No
+RES-3101,2026-03-17,8th,Engineering,1,No Experience,1,Python Basics,Team Study,Cafe Sales,4,Team,Yes
+RES-3102,2026-03-18,8th,Natural Science,2,Basic,3,Visualization,Reading,Survey Analysis,4,Solo,Yes
+RES-3103,2026-03-19,8th,Engineering,3,Project,5,Machine Learning,Video,Movie Ratings,3,Pair,Yes
+RES-3104,2026-03-20,8th,Natural Science,4,No Experience,8,Data Analysis,Practice,Cafe Sales,5,Team,Yes
+RES-3105,2026-03-21,8th,Engineering,1,Basic,2,SQL,Team Study,Cafe Sales,5,Solo,Yes
+RES-3106,2026-03-01,8th,Business,2,Project,4,Data Analysis,Reading,Survey Analysis,4,Pair,Yes
+RES-3107,2026-03-02,8th,Humanities,3,No Experience,6,SQL,Video,Movie Ratings,3,Team,Yes
+RES-3108,2026-03-03,8th,Business,4,Basic,1,Python Basics,Practice,Cafe Sales,5,Solo,Yes
+RES-3109,2026-03-04,8th,Humanities,2,Project,3,Visualization,Reading,Survey Analysis,4,Pair,No
+RES-3110,2026-03-05,8th,Business,3,No Experience,5,Machine Learning,Video,Movie Ratings,3,Team,Yes
+RES-3111,2026-03-06,8th,Humanities,4,Basic,1,Visualization,Practice,Cafe Sales,5,Solo,Yes
+RES-3112,2026-03-07,8th,Business,1,Project,3,Machine Learning,Team Study,Survey Analysis,4,Pair,Yes
+RES-3113,2026-03-08,8th,Social Science,2,No Experience,5,Data Analysis,Reading,Movie Ratings,3,Solo,Yes
+RES-3114,2026-03-09,8th,Economics,3,Basic,8,SQL,Video,Cafe Sales,3,Pair,Yes
+RES-3115,2026-03-10,8th,Social Science,4,No Experience,2,Python Basics,,Survey Analysis,5,Team,Yes
+RES-3116,2026-03-11,8th,Economics,1,Basic,4,SQL,Team Study,Movie Ratings,4,Solo,Yes
+RES-3117,2026-03-12,8th,Social Science,2,Project,6,Python Basics,Reading,Cafe Sales,3,Pair,Yes
+RES-3118,2026-03-13,8th,Economics,3,No Experience,1,Visualization,Practice,Cafe Sales,5,Team,No
+RES-3119,2026-03-14,8th,Social Science,4,Basic,3,Machine Learning,Team Study,Survey Analysis,4,Solo,Yes
+RES-3120,2026-03-15,8th,Engineering,1,Project,5,Data Analysis,Reading,Movie Ratings,3,Pair,Yes
+RES-3121,2026-03-16,8th,Natural Science,3,No Experience,1,Machine Learning,Video,Cafe Sales,2,Team,Yes
+RES-3122,2026-03-17,8th,Engineering,4,Basic,3,,Practice,Survey Analysis,5,Solo,Yes
+RES-3123,2026-03-18,8th,Natural Science,1,Project,5,SQL,Team Study,Movie Ratings,4,Pair,Yes
+RES-3124,2026-03-19,8th,Engineering,2,No Experience,8,Python Basics,Reading,Cafe Sales,3,Team,Yes
+RES-3125,2026-03-20,8th,Natural Science,3,Basic,2,Visualization,Video,Survey Analysis,5,Solo,Yes
+RES-3126,2026-03-21,8th,Engineering,4,Project,4,Python Basics,Practice,Movie Ratings,4,Pair,Yes
+RES-3127,2026-03-01,8th,Business,1,No Experience,6,Visualization,Reading,Cafe Sales,3,Solo,No
+RES-3128,2026-03-02,8th,Humanities,2,Basic,1,Machine Learning,Video,Survey Analysis,5,Pair,Yes
+RES-3129,2026-03-03,8th,Business,3,Project,3,Data Analysis,Practice,Movie Ratings,5,Team,Yes
+RES-3130,2026-03-04,8th,Humanities,4,No Experience,5,SQL,Team Study,Cafe Sales,4,Solo,Yes
+RES-3131,2026-03-05,8th,Business,1,Basic,1,Data Analysis,Reading,Cafe Sales,3,Pair,Yes
+RES-3132,2026-03-06,8th,Humanities,2,Project,3,SQL,Video,Survey Analysis,5,Team,Yes
+RES-3133,2026-03-07,8th,Business,4,No Experience,5,Python Basics,Practice,Movie Ratings,3,Solo,Yes
+RES-3134,2026-03-08,8th,Social Science,1,Project,8,Visualization,Team Study,Cafe Sales,3,Pair,Yes
+RES-3135,2026-03-09,8th,Economics,2,No Experience,2,Machine Learning,Reading,Survey Analysis,5,Team,Yes
+RES-3136,2026-03-10,8th,Social Science,3,Basic,4,Visualization,Practice,Movie Ratings,4,Solo,No
+RES-3137,2026-03-11,8th,Economics,4,Project,6,Machine Learning,Team Study,Cafe Sales,4,Pair,Yes
+RES-3138,2026-03-12,8th,Social Science,1,No Experience,1,Data Analysis,Reading,Survey Analysis,3,Team,Yes
+RES-3139,2026-03-13,8th,Economics,2,Basic,3,SQL,Video,Movie Ratings,5,Solo,Yes
+RES-3063,2026-03-21,8th,Engineering,4,Project,5,Data Analysis,Reading,Survey Analysis,5,Solo,Yes
+RES-3140,2026-03-14,8th,Social Science,3,Project,5,Python Basics,Practice,Cafe Sales,4,Pair,Yes
+RES-3141,2026-03-15,8th,Engineering,4,No Experience,1,SQL,Team Study,Survey Analysis,2,Solo,Yes
+RES-3142,2026-03-16,8th,Natural Science,1,Basic,3,Python Basics,Reading,Movie Ratings,5,Pair,Yes
+RES-3143,2026-03-17,8th,Engineering,2,Project,5,Visualization,Video,Cafe Sales,4,Team,Yes
+RES-3144,2026-03-18,8th,Natural Science,3,No Experience,8,Machine Learning,Practice,Cafe Sales,3,Solo,Yes
+RES-3145,2026-03-19,8th,Engineering,1,Basic,2,Data Analysis,Reading,Survey Analysis,3,Pair,No
+RES-3146,2026-03-20,8th,Natural Science,2,Project,4,Machine Learning,Video,Movie Ratings,5,Team,Yes
+RES-3147,2026-03-21,8th,Engineering,3,No Experience,6,Data Analysis,Practice,Cafe Sales,4,Solo,Yes
+RES-3148,2026-03-01,8th,Business,4,Basic,1,SQL,Team Study,Survey Analysis,3,Pair,Yes
+RES-3149,2026-03-02,8th,Humanities,1,Project,3,Python Basics,Reading,Movie Ratings,5,Team,Yes
+RES-3150,2026-03-03,8th,Business,2,No Experience,5,Visualization,Video,Cafe Sales,4,Solo,Yes

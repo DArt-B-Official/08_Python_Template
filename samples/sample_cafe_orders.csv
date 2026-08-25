@@ -1,0 +1,183 @@
+order_id,order_date,day_of_week,time_slot,store_location,product_name,category,price,quantity,discount_rate,payment_method,customer_type,total_sales
+ORD-1001,2026-03-02,Mon,Morning,Gangnam,Americano,Coffee,3500,1,,Card,Member,3500
+ORD-1002,2026-03-03,Tue,Afternoon,Hongdae,Cold Brew,Coffee,4800,2,0.05,Cash,Guest,9120
+ORD-1003,2026-03-04,Wed,Morning,Jamsil,Chocolate Cake,Dessert,6500,3,0.1,Mobile Pay,Member,17550
+ORD-1004,2026-03-05,Thu,Afternoon,Gangnam,Americano,Coffee,3500,4,0.15,Card,Guest,11900
+ORD-1005,2026-03-06,Fri,Morning,Hongdae,Cold Brew,Coffee,4800,1,0,Cash,Member,4800
+ORD-1006,2026-03-07,Sat,Afternoon,Jamsil,Chocolate Cake,Dessert,6500,3,0.05,Mobile Pay,Guest,18525
+ORD-1007,2026-03-08,Sun,Morning,Gangnam,Americano,Coffee,3500,3,0.1,Card,Member,9450
+ORD-1008,2026-03-09,Mon,Afternoon,Hongdae,Green Tea,Tea,4300,4,0.15,Cash,Guest,14620
+ORD-1009,2026-03-10,Tue,Morning,Jamsil,Bagel,Bakery,3800,1,0,Mobile Pay,Member,3800
+ORD-1010,2026-03-11,Wed,Afternoon,Gangnam,Latte,Coffee,4500,2,0.05,Card,Member,8550
+ORD-1011,2026-03-12,Thu,Morning,Hongdae,Green Tea,Tea,4300,3,0.1,Cash,Guest,11610
+ORD-1012,2026-03-13,Fri,Evening,Jamsil,Bagel,Bakery,3800,4,0.15,Mobile Pay,Member,12920
+ORD-1013,2026-03-14,Sat,Lunch,Gangnam,Latte,Coffee,4500,1,0,Card,Guest,4500
+ORD-1014,2026-03-15,Sun,Evening,Jamsil,Green Tea,Tea,4300,2,0.05,Cash,Member,8170
+ORD-1015,2026-03-16,Mon,Lunch,Gangnam,Sandwich,Bakery,7200,3,0.1,Mobile Pay,Guest,19440
+ORD-1016,2026-03-17,Tue,Evening,Hongdae,Vanilla Latte,Coffee,5000,4,0.15,Card,Member,17000
+ORD-1017,2026-03-18,Wed,Lunch,Jamsil,Lemon Ade,Ade,5200,1,0,Cash,Guest,5200
+ORD-1018,2026-03-19,Thu,Evening,Gangnam,Sandwich,Bakery,7200,2,0.05,,Member,13680
+ORD-1019,2026-03-20,Fri,Lunch,Hongdae,Vanilla Latte,Coffee,5000,3,0.1,Card,Member,13500
+ORD-1020,2026-03-21,Sat,Evening,Jamsil,Lemon Ade,Ade,5200,4,0.15,Cash,Guest,17680
+ORD-1021,2026-03-22,Sun,Lunch,Gangnam,Sandwich,Bakery,7200,2,0,Mobile Pay,Member,14400
+ORD-1022,2026-03-23,Mon,Evening,Hongdae,Cold Brew,Coffee,4800,2,0.05,Card,Guest,9120
+ORD-1023,2026-03-24,Tue,Afternoon,Jamsil,Chocolate Cake,Dessert,6500,3,0.1,Cash,Member,17550
+ORD-1024,2026-03-25,Wed,Morning,Gangnam,Americano,Coffee,3500,4,,Mobile Pay,Guest,14000
+ORD-1025,2026-03-26,Thu,Afternoon,Hongdae,Cold Brew,Coffee,4800,1,0,Card,Member,4800
+ORD-1026,2026-03-27,Fri,Morning,Jamsil,Chocolate Cake,Dessert,6500,3,0.05,Cash,Guest,18525
+ORD-1027,2026-03-28,Sat,Afternoon,Hongdae,Americano,Coffee,3500,3,0.1,Mobile Pay,Member,9450
+ORD-1028,2026-03-29,Sun,Morning,Jamsil,Cold Brew,Coffee,4800,4,0.15,Card,Member,16320
+ORD-1029,2026-03-30,Mon,Afternoon,Gangnam,Bagel,Bakery,3800,1,0,Cash,Guest,3800
+ORD-1030,2026-03-31,Tue,Morning,Hongdae,Latte,Coffee,4500,2,0.05,Mobile Pay,Member,8550
+ORD-1031,2026-04-01,Wed,Afternoon,Jamsil,Green Tea,Tea,4300,3,0.1,Card,Guest,11610
+ORD-1032,2026-04-02,Thu,Morning,Gangnam,Bagel,Bakery,3800,4,0.15,Cash,Member,12920
+ORD-1033,2026-04-03,Fri,Afternoon,Hongdae,Latte,Coffee,4500,1,0,Mobile Pay,Guest,4500
+ORD-1034,2026-04-04,Sat,Lunch,Jamsil,Green Tea,Tea,4300,2,0.05,Card,Member,8170
+ORD-1035,2026-04-05,Sun,Evening,Gangnam,Bagel,Bakery,3800,3,0.1,Cash,Guest,10260
+ORD-1036,2026-04-06,Mon,Lunch,Hongdae,Vanilla Latte,Coffee,5000,4,0.15,Mobile Pay,Member,17000
+ORD-1037,2026-04-07,Tue,Evening,Jamsil,Lemon Ade,Ade,5200,1,0,Card,Member,5200
+ORD-1038,2026-04-08,Wed,Lunch,Gangnam,Sandwich,Bakery,7200,2,0.05,Cash,Guest,13680
+ORD-1039,2026-04-09,Thu,Evening,Hongdae,Vanilla Latte,Coffee,5000,3,0.1,Mobile Pay,Member,13500
+ORD-1040,2026-04-10,Fri,Lunch,Gangnam,Lemon Ade,Ade,5200,4,0.15,Card,Guest,17680
+ORD-1041,2026-04-11,Sat,Evening,Hongdae,Sandwich,Bakery,7200,2,0,Cash,Member,14400
+ORD-1042,2026-04-12,Sun,Lunch,Jamsil,Vanilla Latte,Coffee,5000,2,0.05,Mobile Pay,Guest,9500
+ORD-1043,2026-03-02,Mon,Evening,Gangnam,Chocolate Cake,Dessert,6500,3,0.1,Card,Member,17550
+ORD-1044,2026-03-03,Tue,Lunch,Hongdae,Americano,Coffee,3500,4,0.15,Cash,Guest,11900
+ORD-1045,2026-03-04,Wed,Morning,Jamsil,Cold Brew,Coffee,4800,1,0,Mobile Pay,,4800
+ORD-1046,2026-03-05,Thu,Afternoon,Gangnam,Chocolate Cake,Dessert,6500,3,0.05,Card,Member,18525
+ORD-1047,2026-03-06,Fri,Morning,Hongdae,Americano,Coffee,3500,3,,Cash,Guest,10500
+ORD-1048,2026-03-07,Sat,Afternoon,Jamsil,Cold Brew,Coffee,4800,4,0.15,Mobile Pay,Member,16320
+ORD-1049,2026-03-08,Sun,Morning,Gangnam,Chocolate Cake,Dessert,6500,1,0,Card,Guest,6500
+ORD-1050,2026-03-09,Mon,Afternoon,Hongdae,Latte,Coffee,4500,2,0.05,Cash,Member,8550
+ORD-1051,2026-03-10,Tue,Morning,Jamsil,Green Tea,Tea,4300,3,0.1,Mobile Pay,Guest,11610
+ORD-1052,2026-03-11,Wed,Afternoon,Gangnam,Bagel,Bakery,3800,4,0.15,Card,Member,12920
+ORD-1053,2026-03-12,Thu,Morning,Jamsil,Latte,Coffee,4500,1,0,Cash,Guest,4500
+ORD-1054,2026-03-13,Fri,Afternoon,Gangnam,Green Tea,Tea,4300,2,0.05,Mobile Pay,Member,8170
+ORD-1055,2026-03-14,Sat,Morning,Hongdae,Bagel,Bakery,3800,3,0.1,Card,Member,10260
+ORD-1056,2026-03-15,Sun,Evening,Jamsil,Latte,Coffee,4500,4,0.15,Cash,Guest,15300
+ORD-1057,2026-03-16,Mon,Lunch,Gangnam,Lemon Ade,Ade,5200,1,0,Mobile Pay,Member,5200
+ORD-1058,2026-03-17,Tue,Evening,Hongdae,Sandwich,Bakery,7200,2,0.05,Card,Guest,13680
+ORD-1059,2026-03-18,Wed,Lunch,Jamsil,Vanilla Latte,Coffee,5000,3,0.1,Cash,Member,13500
+ORD-1060,2026-03-19,Thu,Evening,Gangnam,Lemon Ade,Ade,5200,4,0.15,Mobile Pay,Guest,17680
+ORD-1061,2026-03-20,Fri,Lunch,Hongdae,Sandwich,Bakery,7200,2,0,Card,Member,14400
+ORD-1062,2026-03-21,Sat,Evening,Jamsil,Vanilla Latte,Coffee,5000,2,0.05,,Guest,9500
+ORD-1063,2026-03-22,Sun,Lunch,Gangnam,Lemon Ade,Ade,5200,3,0.1,Mobile Pay,Member,14040
+ORD-1064,2026-03-23,Mon,Evening,Hongdae,Americano,Coffee,3500,4,0.15,Card,Member,11900
+ORD-1065,2026-03-24,Tue,Lunch,Jamsil,Cold Brew,Coffee,4800,1,0,Cash,Guest,4800
+ORD-1066,2026-03-25,Wed,Evening,Hongdae,Chocolate Cake,Dessert,6500,3,0.05,Mobile Pay,Member,18525
+ORD-1067,2026-03-26,Thu,Afternoon,Jamsil,Americano,Coffee,3500,3,0.1,Card,Guest,9450
+ORD-1068,2026-03-27,Fri,Morning,Gangnam,Cold Brew,Coffee,4800,4,0.15,Cash,Member,16320
+ORD-1069,2026-03-28,Sat,Afternoon,Hongdae,Chocolate Cake,Dessert,6500,1,0,Mobile Pay,Guest,6500
+ORD-1070,2026-03-29,Sun,Morning,Jamsil,Americano,Coffee,3500,2,,Card,Member,7000
+ORD-1071,2026-03-30,Mon,Afternoon,Gangnam,Green Tea,Tea,4300,3,0.1,Cash,Guest,11610
+ORD-1072,2026-03-31,Tue,Morning,Hongdae,Bagel,Bakery,3800,4,0.15,Mobile Pay,Member,12920
+ORD-1073,2026-04-01,Wed,Afternoon,Jamsil,Latte,Coffee,4500,1,0,Card,Member,4500
+ORD-1074,2026-04-02,Thu,Morning,Gangnam,Green Tea,Tea,4300,2,0.05,Cash,Guest,8170
+ORD-1075,2026-04-03,Fri,Afternoon,Hongdae,Bagel,Bakery,3800,3,0.1,Mobile Pay,Member,10260
+ORD-1021,2026-03-22,Sun,Lunch,Gangnam,Sandwich,Bakery,7200,2,0,Mobile Pay,Member,14400
+ORD-1076,2026-04-04,Sat,Morning,Jamsil,Latte,Coffee,4500,4,0.15,Card,Guest,15300
+ORD-1077,2026-04-05,Sun,Afternoon,Gangnam,Green Tea,Tea,4300,1,0,Cash,Member,4300
+ORD-1078,2026-04-06,Mon,Lunch,Hongdae,Sandwich,Bakery,7200,2,0.05,Mobile Pay,Guest,13680
+ORD-1079,2026-04-07,Tue,Evening,Gangnam,Vanilla Latte,Coffee,5000,3,0.1,Card,Member,13500
+ORD-1080,2026-04-08,Wed,Lunch,Hongdae,Lemon Ade,Ade,5200,4,0.15,Cash,Guest,17680
+ORD-1081,2026-04-09,Thu,Evening,Jamsil,Sandwich,Bakery,7200,2,0,Mobile Pay,Member,14400
+ORD-1082,2026-04-10,Fri,Lunch,Gangnam,Vanilla Latte,Coffee,5000,2,0.05,Card,Member,9500
+ORD-1083,2026-04-11,Sat,Evening,Hongdae,Lemon Ade,Ade,5200,3,0.1,Cash,Guest,14040
+ORD-1084,2026-04-12,Sun,Lunch,Jamsil,Sandwich,Bakery,7200,4,0.15,Mobile Pay,Member,24480
+ORD-1085,2026-03-02,Mon,Evening,Gangnam,Cold Brew,Coffee,4800,1,0,Card,Guest,4800
+ORD-1086,2026-03-03,Tue,Lunch,Hongdae,Chocolate Cake,Dessert,6500,3,0.05,Cash,Member,18525
+ORD-1087,2026-03-04,Wed,Evening,Jamsil,Americano,Coffee,3500,3,0.1,Mobile Pay,Guest,9450
+ORD-1088,2026-03-05,Thu,Lunch,Gangnam,Cold Brew,Coffee,4800,4,0.15,Card,Member,16320
+ORD-1089,2026-03-06,Fri,Morning,Hongdae,Chocolate Cake,Dessert,6500,1,0,Cash,Guest,6500
+ORD-1090,2026-03-07,Sat,Afternoon,Jamsil,Americano,Coffee,3500,2,0.05,Mobile Pay,Member,6650
+ORD-1091,2026-03-08,Sun,Morning,Gangnam,Cold Brew,Coffee,4800,3,0.1,Card,Member,12960
+ORD-1092,2026-03-09,Mon,Afternoon,Jamsil,Bagel,Bakery,3800,4,0.15,Cash,Guest,12920
+ORD-1093,2026-03-10,Tue,Morning,Gangnam,Latte,Coffee,4500,1,,Mobile Pay,Member,4500
+ORD-1094,2026-03-11,Wed,Afternoon,Hongdae,Green Tea,Tea,4300,2,0.05,Card,Guest,8170
+ORD-1095,2026-03-12,Thu,Morning,Jamsil,Bagel,Bakery,3800,3,0.1,Cash,Member,10260
+ORD-1096,2026-03-13,Fri,Afternoon,Gangnam,Latte,Coffee,4500,4,0.15,Mobile Pay,Guest,15300
+ORD-1097,2026-03-14,Sat,Morning,Hongdae,Green Tea,Tea,4300,1,0,Card,Member,4300
+ORD-1098,2026-03-15,Sun,Afternoon,Jamsil,Bagel,Bakery,3800,2,0.05,Cash,Guest,7220
+ORD-1099,2026-03-16,Mon,Morning,Gangnam,Vanilla Latte,Coffee,5000,3,0.1,Mobile Pay,Member,13500
+ORD-1100,2026-03-17,Tue,Evening,Hongdae,Lemon Ade,Ade,5200,4,0.15,Card,Member,17680
+ORD-1101,2026-03-18,Wed,Lunch,Jamsil,Sandwich,Bakery,7200,2,0,Cash,Guest,14400
+ORD-1102,2026-03-19,Thu,Evening,Gangnam,Vanilla Latte,Coffee,5000,2,0.05,Mobile Pay,Member,9500
+ORD-1103,2026-03-20,Fri,Lunch,Hongdae,Lemon Ade,Ade,5200,3,0.1,Card,Guest,14040
+ORD-1104,2026-03-21,Sat,Evening,Jamsil,Sandwich,Bakery,7200,4,0.15,Cash,,24480
+ORD-1105,2026-03-22,Sun,Lunch,Hongdae,Vanilla Latte,Coffee,5000,1,0,Mobile Pay,Guest,5000
+ORD-1106,2026-03-23,Mon,Evening,Jamsil,Chocolate Cake,Dessert,6500,3,0.05,Card,Member,18525
+ORD-1107,2026-03-24,Tue,Lunch,Gangnam,Americano,Coffee,3500,3,0.1,Cash,Guest,9450
+ORD-1108,2026-03-25,Wed,Evening,Hongdae,Cold Brew,Coffee,4800,4,0.15,Mobile Pay,Member,16320
+ORD-1109,2026-03-26,Thu,Lunch,Jamsil,Chocolate Cake,Dessert,6500,1,0,Card,Member,6500
+ORD-1110,2026-03-27,Fri,Evening,Gangnam,Americano,Coffee,3500,2,0.05,Cash,Guest,6650
+ORD-1111,2026-03-28,Sat,Afternoon,Hongdae,Cold Brew,Coffee,4800,3,0.1,Mobile Pay,Member,12960
+ORD-1112,2026-03-29,Sun,Morning,Jamsil,Chocolate Cake,Dessert,6500,4,0.15,Card,Guest,22100
+ORD-1113,2026-03-30,Mon,Afternoon,Gangnam,Latte,Coffee,4500,1,0,Cash,Member,4500
+ORD-1114,2026-03-31,Tue,Morning,Hongdae,Green Tea,Tea,4300,2,0.05,Mobile Pay,Guest,8170
+ORD-1115,2026-04-01,Wed,Afternoon,Jamsil,Bagel,Bakery,3800,3,0.1,Card,Member,10260
+ORD-1116,2026-04-02,Thu,Morning,Gangnam,Latte,Coffee,4500,4,,Cash,Guest,18000
+ORD-1117,2026-04-03,Fri,Afternoon,Hongdae,Green Tea,Tea,4300,1,0,Mobile Pay,Member,4300
+ORD-1118,2026-04-04,Sat,Morning,Gangnam,Bagel,Bakery,3800,2,0.05,Card,Member,7220
+ORD-1119,2026-04-05,Sun,Afternoon,Hongdae,Latte,Coffee,4500,3,0.1,,Guest,12150
+ORD-1120,2026-04-06,Mon,Morning,Jamsil,Lemon Ade,Ade,5200,4,0.15,Mobile Pay,Member,17680
+ORD-1121,2026-04-07,Tue,Afternoon,Gangnam,Sandwich,Bakery,7200,2,0,Card,Guest,14400
+ORD-1122,2026-04-08,Wed,Lunch,Hongdae,Vanilla Latte,Coffee,5000,2,0.05,Cash,Member,9500
+ORD-1123,2026-04-09,Thu,Evening,Jamsil,Lemon Ade,Ade,5200,3,0.1,Mobile Pay,Guest,14040
+ORD-1124,2026-04-10,Fri,Lunch,Gangnam,Sandwich,Bakery,7200,4,0.15,Card,Member,24480
+ORD-1125,2026-04-11,Sat,Evening,Hongdae,Vanilla Latte,Coffee,5000,1,0,Cash,Guest,5000
+ORD-1126,2026-04-12,Sun,Lunch,Jamsil,Lemon Ade,Ade,5200,2,0.05,Mobile Pay,Member,9880
+ORD-1127,2026-03-02,Mon,Evening,Gangnam,Americano,Coffee,3500,3,0.1,Card,Member,9450
+ORD-1128,2026-03-03,Tue,Lunch,Hongdae,Cold Brew,Coffee,4800,4,0.15,Cash,Guest,16320
+ORD-1129,2026-03-04,Wed,Evening,Jamsil,Chocolate Cake,Dessert,6500,1,0,Mobile Pay,Member,6500
+ORD-1130,2026-03-05,Thu,Lunch,Gangnam,Americano,Coffee,3500,2,0.05,Card,Guest,6650
+ORD-1131,2026-03-06,Fri,Evening,Jamsil,Cold Brew,Coffee,4800,3,0.1,Cash,Member,12960
+ORD-1132,2026-03-07,Sat,Lunch,Gangnam,Chocolate Cake,Dessert,6500,4,0.15,Mobile Pay,Guest,22100
+ORD-1133,2026-03-08,Sun,Morning,Hongdae,Americano,Coffee,3500,1,0,Card,Member,3500
+ORD-1134,2026-03-09,Mon,Afternoon,Jamsil,Green Tea,Tea,4300,2,0.05,Cash,Guest,8170
+ORD-1135,2026-03-10,Tue,Morning,Gangnam,Bagel,Bakery,3800,3,0.1,Mobile Pay,Member,10260
+ORD-1136,2026-03-11,Wed,Afternoon,Hongdae,Latte,Coffee,4500,4,0.15,Card,Member,15300
+ORD-1137,2026-03-12,Thu,Morning,Jamsil,Green Tea,Tea,4300,1,0,Cash,Guest,4300
+ORD-1138,2026-03-13,Fri,Afternoon,Gangnam,Bagel,Bakery,3800,2,0.05,Mobile Pay,Member,7220
+ORD-1139,2026-03-14,Sat,Morning,Hongdae,Latte,Coffee,4500,3,,Card,Guest,13500
+ORD-1140,2026-03-15,Sun,Afternoon,Jamsil,Green Tea,Tea,4300,4,0.15,Cash,Member,14620
+ORD-1141,2026-03-16,Mon,Morning,Gangnam,Sandwich,Bakery,7200,2,0,Mobile Pay,Guest,14400
+ORD-1088,2026-03-05,Thu,Lunch,Gangnam,Cold Brew,Coffee,4800,4,0.15,Card,Member,16320
+ORD-1142,2026-03-17,Tue,Afternoon,Hongdae,Vanilla Latte,Coffee,5000,2,0.05,Card,Member,9500
+ORD-1143,2026-03-18,Wed,Morning,Jamsil,Lemon Ade,Ade,5200,3,0.1,Cash,Guest,14040
+ORD-1144,2026-03-19,Thu,Evening,Hongdae,Sandwich,Bakery,7200,4,0.15,Mobile Pay,Member,24480
+ORD-1145,2026-03-20,Fri,Lunch,Jamsil,Vanilla Latte,Coffee,5000,1,0,Card,Member,5000
+ORD-1146,2026-03-21,Sat,Evening,Gangnam,Lemon Ade,Ade,5200,2,0.05,Cash,Guest,9880
+ORD-1147,2026-03-22,Sun,Lunch,Hongdae,Sandwich,Bakery,7200,3,0.1,Mobile Pay,Member,19440
+ORD-1148,2026-03-23,Mon,Evening,Jamsil,Cold Brew,Coffee,4800,4,0.15,Card,Guest,16320
+ORD-1149,2026-03-24,Tue,Lunch,Gangnam,Chocolate Cake,Dessert,6500,1,0,Cash,Member,6500
+ORD-1150,2026-03-25,Wed,Evening,Hongdae,Americano,Coffee,3500,2,0.05,Mobile Pay,Guest,6650
+ORD-1151,2026-03-26,Thu,Lunch,Jamsil,Cold Brew,Coffee,4800,3,0.1,Card,Member,12960
+ORD-1152,2026-03-27,Fri,Evening,Gangnam,Chocolate Cake,Dessert,6500,4,0.15,Cash,Guest,22100
+ORD-1153,2026-03-28,Sat,Lunch,Hongdae,Americano,Coffee,3500,1,0,Mobile Pay,Member,3500
+ORD-1154,2026-03-29,Sun,Evening,Jamsil,Cold Brew,Coffee,4800,2,0.05,Card,Member,9120
+ORD-1155,2026-03-30,Mon,Afternoon,Gangnam,Bagel,Bakery,3800,3,0.1,Cash,Guest,10260
+ORD-1156,2026-03-31,Tue,Morning,Hongdae,Latte,Coffee,4500,4,0.15,Mobile Pay,Member,15300
+ORD-1157,2026-04-01,Wed,Afternoon,Gangnam,Green Tea,Tea,4300,1,0,Card,Guest,4300
+ORD-1158,2026-04-02,Thu,Morning,Hongdae,Bagel,Bakery,3800,2,0.05,Cash,Member,7220
+ORD-1159,2026-04-03,Fri,Afternoon,Jamsil,Latte,Coffee,4500,3,0.1,Mobile Pay,Guest,12150
+ORD-1160,2026-04-04,Sat,Morning,Gangnam,Green Tea,Tea,4300,4,0.15,Card,Member,14620
+ORD-1161,2026-04-05,Sun,Afternoon,Hongdae,Bagel,Bakery,3800,2,0,Cash,Guest,7600
+ORD-1162,2026-04-06,Mon,Morning,Jamsil,Vanilla Latte,Coffee,5000,2,,Mobile Pay,Member,10000
+ORD-1163,2026-04-07,Tue,Afternoon,Gangnam,Lemon Ade,Ade,5200,3,0.1,Card,Member,14040
+ORD-1164,2026-04-08,Wed,Morning,Hongdae,Sandwich,Bakery,7200,4,0.15,Cash,Guest,24480
+ORD-1165,2026-04-09,Thu,Afternoon,Jamsil,Vanilla Latte,Coffee,5000,1,0,Mobile Pay,Member,5000
+ORD-1166,2026-04-10,Fri,Lunch,Gangnam,Lemon Ade,Ade,5200,2,0.05,Card,Guest,9880
+ORD-1167,2026-04-11,Sat,Evening,Hongdae,Sandwich,Bakery,7200,3,0.1,Cash,Member,19440
+ORD-1168,2026-04-12,Sun,Lunch,Jamsil,Vanilla Latte,Coffee,5000,4,0.15,Mobile Pay,Guest,17000
+ORD-1169,2026-03-02,Mon,Evening,Gangnam,Chocolate Cake,Dessert,6500,1,0,Card,Member,6500
+ORD-1170,2026-03-03,Tue,Lunch,Jamsil,Americano,Coffee,3500,2,0.05,Cash,Guest,6650
+ORD-1171,2026-03-04,Wed,Evening,Gangnam,Cold Brew,Coffee,4800,3,0.1,Mobile Pay,Member,12960
+ORD-1172,2026-03-05,Thu,Lunch,Hongdae,Chocolate Cake,Dessert,6500,4,0.15,Card,Member,22100
+ORD-1173,2026-03-06,Fri,Evening,Jamsil,Americano,Coffee,3500,1,0,Cash,Guest,3500
+ORD-1174,2026-03-07,Sat,Lunch,Gangnam,Cold Brew,Coffee,4800,2,0.05,Mobile Pay,Member,9120
+ORD-1175,2026-03-08,Sun,Evening,Hongdae,Chocolate Cake,Dessert,6500,3,0.1,Card,Guest,17550
+ORD-1176,2026-03-09,Mon,Lunch,Jamsil,Latte,Coffee,4500,4,0.15,Cash,Member,15300
+ORD-1177,2026-03-10,Tue,Morning,Gangnam,Green Tea,Tea,4300,1,0,Mobile Pay,Guest,4300
+ORD-1178,2026-03-11,Wed,Afternoon,Hongdae,Bagel,Bakery,3800,2,0.05,Card,Member,7220
+ORD-1179,2026-03-12,Thu,Morning,Jamsil,Latte,Coffee,4500,3,0.1,Cash,Guest,12150
+ORD-1180,2026-03-13,Fri,Afternoon,Gangnam,Green Tea,Tea,4300,4,0.15,Mobile Pay,Member,14620
